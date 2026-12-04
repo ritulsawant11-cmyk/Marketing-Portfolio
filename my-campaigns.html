@@ -11,7 +11,7 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=IBM+Plex+Mono:wght@500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;500;600;700;800&family=Pinyon+Script&display=swap">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
@@ -20,10 +20,7 @@
 
   <header class="site-header">
     <div class="container nav-bar">
-      <a class="brand" href="index.html">
-        <span class="brand-mark" aria-hidden="true">RS</span>
-        <span>Ritul Sawant</span>
-      </a>
+      <a class="brand-signature" href="index.html">Ritul Sawant</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
         Menu
       </button>
@@ -38,7 +35,7 @@
     </div>
   </header>
 
-  <main id="main-content" class="container container-narrow">
+  <main id="main-content" class="container">
     <header class="page-header">
       <span class="section-kicker">Speculative Campaigns</span>
       <h1>How I'd Market It</h1>
@@ -53,19 +50,71 @@
       <button class="filter-btn" type="button" data-filter="financial-services" aria-pressed="false">Financial Services</button>
     </div>
 
-    <section class="card-grid" aria-label="Campaign proposal list" data-filter-grid>
-      <article class="card" data-category="template">
-        <span class="tag">Reusable Blueprint</span>
-        <h2>Campaign Proposal Template</h2>
-        <p>The standard structure behind every speculative pitch on this site: snapshot, opportunity, audience table, three-email sequence, four-week timeline and measurement plan.</p>
-        <a class="card-link" href="campaign-template.html">Open template <span aria-hidden="true">&rarr;</span></a>
+    <section class="work-grid" aria-label="Campaign proposal list" data-filter-grid>
+      <article class="work-card" data-category="template">
+        <div class="work-visual work-visual-cobalt">
+          <span class="work-visual-kicker">Reusable Blueprint</span>
+          <div class="work-visual-poster">
+            <strong>6-Part Proposal</strong>
+            <ul class="poster-mini-list">
+              <li>Snapshot &amp; Opportunity</li>
+              <li>Objective &amp; Audience table</li>
+              <li>3 styled email mockups</li>
+              <li>Timeline &amp; A/B tests</li>
+            </ul>
+          </div>
+          <span class="work-visual-foot">Proposal 01</span>
+        </div>
+
+        <div class="work-body">
+          <div class="work-top">
+            <div>
+              <span class="work-brand">Reusable Blueprint</span>
+              <h2>Campaign Proposal Template</h2>
+            </div>
+            <span class="work-num">01.</span>
+          </div>
+          <p>
+            The standard structure behind every speculative pitch on this site: snapshot, opportunity, audience table, three-email sequence with rationale, four-week timeline and measurement plan.
+          </p>
+          <a class="work-action" href="campaign-template.html">Open template &searr;</a>
+          <div class="work-tags">
+            Template / Email Marketing / Audience Plan / Timeline / Measurement
+          </div>
+        </div>
       </article>
 
-      <article class="card card-muted card-static" data-category="financial-services">
-        <span class="tag tag-neutral">Financial Services &middot; Coming soon</span>
-        <h2>Workplace Pension Onboarding Sequence</h2>
-        <p>Speculative lifecycle campaign designed to help newly enrolled UK scheme members log in, check beneficiaries and understand employer matching.</p>
-        <span class="muted">In progress &mdash; publishing soon</span>
+      <article class="work-card" data-category="financial-services">
+        <div class="work-visual work-visual-olive">
+          <span class="work-visual-kicker">Financial Services &middot; Soon</span>
+          <div class="work-visual-poster">
+            <strong>Pension Onboarding</strong>
+            <ul class="poster-mini-list">
+              <li>First-login welcome flow</li>
+              <li>Employer match clarity</li>
+              <li>Beneficiary check prompt</li>
+              <li>Plain-English UK copy</li>
+            </ul>
+          </div>
+          <span class="work-visual-foot">In Progress</span>
+        </div>
+
+        <div class="work-body">
+          <div class="work-top">
+            <div>
+              <span class="work-brand">Financial Services &middot; Coming Soon</span>
+              <h2>Workplace Pension Onboarding Sequence</h2>
+            </div>
+            <span class="work-num">02.</span>
+          </div>
+          <p>
+            Speculative lifecycle campaign designed to help newly enrolled UK scheme members log in, check beneficiaries and understand employer matching in plain English.
+          </p>
+          <span class="muted" style="font-size:0.8rem;font-weight:700;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:1rem;">In progress &mdash; publishing soon</span>
+          <div class="work-tags">
+            Financial Services / Lifecycle Email / Workplace Pensions / Plain English / Coming Soon
+          </div>
+        </div>
       </article>
     </section>
   </main>
