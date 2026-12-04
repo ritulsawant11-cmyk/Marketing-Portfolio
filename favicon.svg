@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="RS favicon">
-  <rect width="64" height="64" rx="14" fill="#6b0f2a"/>
-  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#ffffff" font-family="Impact, 'Arial Narrow', -apple-system, sans-serif" font-size="28" font-weight="700" letter-spacing="1">RS</text>
+  <rect width="64" height="64" rx="14" fill="#9eb7cd"/>
+  <rect x="4" y="4" width="56" height="56" rx="11" fill="none" stroke="#16181c" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#16181c" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-weight="600" letter-spacing="1">RS</text>
 </svg>

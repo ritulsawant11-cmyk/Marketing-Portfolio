@@ -11,7 +11,7 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Dancing+Script:wght@600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=IBM+Plex+Mono:wght@500;600&display=swap">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
@@ -39,299 +39,297 @@
   </header>
 
   <main id="main-content" class="container">
-    <div class="editorial-board">
-      <!-- 1. Editorial Hero Cover -->
-      <section class="bento-panel cover-panel" aria-labelledby="hero-heading">
-        <div class="cover-grid">
-          <p class="cover-note">
-            Part economist, part marketer. Researching markets and turning insights into campaigns that earn attention.
-          </p>
+    <div class="scrapbook-shell">
+      <!-- 1. Hero Paper Spread -->
+      <section class="hero-spread" aria-labelledby="hero-heading">
+        <span class="hero-kicker">&#10022; Market Research &amp; Marketing &#10022;</span>
+        <h1 id="hero-heading" class="hero-title">Portfolio</h1>
+        <div class="hero-name-highlight">Ritul Sawant</div>
+        <p class="hero-role">
+          Part economist, part marketer &mdash; researching markets across food, fashion, sports and finance, then showing how I'd market the brands inside them.
+        </p>
 
-          <div class="cover-center">
-            <h1 id="hero-heading" class="cover-headline">
-              Marketing
-              <span class="cover-script">Research &amp; Campaigns</span>
-            </h1>
-            <p class="cover-sub">
-              I study how real brands win customers across food, fashion, sports and finance &mdash; then map out how I'd market them next.
-            </p>
-            <div class="cover-actions">
-              <a class="btn" href="case-studies.html">Explore Case Studies</a>
-              <a class="btn btn-secondary" href="my-campaigns.html">How I'd Market It</a>
+        <div class="hero-collage">
+          <div class="polaroid-frame">
+            <!-- Minimal paperclip SVG accent -->
+            <svg class="paperclip" viewBox="0 0 24 36" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M8 10v16a4 4 0 0 0 8 0V8a6 6 0 0 0-12 0v18a8 8 0 0 0 16 0V12"/>
+            </svg>
+            <div class="polaroid-inner">
+              <p class="polaroid-inner-title">Real brand teardowns &amp; speculative campaigns.</p>
+              <p>By day I explain workplace pensions in plain English at Diligenta. The rest of the time I research markets and design campaigns from scratch.</p>
+            </div>
+            <div class="polaroid-caption">
+              <span>Scotland, UK</span>
+              <span class="hand-note">plain English &amp; proof</span>
             </div>
           </div>
 
-          <p class="cover-note cover-right-note">
-            By day: explaining workplace pensions in plain English at Diligenta. By night: building case studies &amp; campaign blueprints.
-          </p>
+          <div class="sketch-card">
+            <span class="sketch-card-label">Markets I Study</span>
+            <p style="font-size:0.86rem;margin:0;color:var(--text-muted);">
+              Two ways of thinking in one place: structured market research case studies and full speculative campaign pitches.
+            </p>
+            <div class="sketch-sectors" aria-label="Sectors">
+              <span class="tag">Food</span>
+              <span class="tag">Fashion</span>
+              <span class="tag">Sports</span>
+              <span class="tag">Finance</span>
+            </div>
+          </div>
         </div>
 
-        <div class="cover-footer">
-          <span>Ritul Sawant &middot; Scotland, UK</span>
-          <div class="sector-strip" aria-label="Focus sectors">
-            <span class="tag">Food</span>
-            <span class="tag">Fashion</span>
-            <span class="tag">Sports</span>
-            <span class="tag">Finance</span>
-          </div>
+        <div class="hero-actions">
+          <a class="btn" href="case-studies.html">Explore Case Studies</a>
+          <a class="btn btn-secondary" href="my-campaigns.html">How I'd Market It</a>
         </div>
       </section>
 
-      <!-- 2. Full-Width Wine "WHO AM I" Band (Qualifications excluded for main portfolio) -->
-      <section class="bento-panel bento-wine" aria-labelledby="whoami-heading">
-        <div class="panel-topbar">
-          <div class="panel-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-          <span class="cs-step-label">Introduction</span>
-        </div>
-
-        <div class="whoami-grid">
-          <div>
-            <h2 id="whoami-heading" class="whoami-title">Who Am I</h2>
-            <p>
-              I'm Ritul Sawant, an early-career UK professional with a background in economics and sports management. By day, I explain workplace pensions in plain English at Diligenta &mdash; seeing first-hand where customer communication breaks down and how clarity builds trust.
-            </p>
-            <p>
-              The rest of the time, I'm researching markets across food, fashion, sports and finance, dissecting why real brand campaigns work, and designing speculative campaigns from audience research to email sequences and A/B tests.
-            </p>
-            <div class="pill-row" aria-label="Core areas">
-              <span class="pill-light">Market Research</span>
-              <span class="pill-light">Campaign Strategy</span>
-              <span class="pill-light">Lifecycle &amp; Email</span>
-              <span class="pill-light">Plain-English Finance</span>
+      <!-- 2. Denim Band: Typewriter ABOUT ME + Envelope Note (No Qualifications) -->
+      <section class="denim-band" aria-labelledby="about-heading">
+        <div class="about-collage-grid">
+          <div class="typewriter-wrap">
+            <div class="typewriter-paper">
+              <h2 id="about-heading">About Me</h2>
+              <p>
+                Hi, I'm <strong>Ritul Sawant</strong> &mdash; an early-career UK professional with a background in economics and sports management. By day, I explain workplace pensions in plain English at <strong>Diligenta</strong>, seeing every day where customer messaging works and where jargon gets in the way.
+              </p>
+              <p>
+                The rest of the time, I research markets across food, fashion, sports and finance, break down real company marketing, and build speculative campaigns across email, social, positioning and lifecycle marketing.
+              </p>
+            </div>
+            <div class="typewriter-roller" aria-hidden="true">
+              <div class="roller-bar"></div>
+              <div class="typewriter-keys">
+                <span class="tw-key">Research</span>
+                <span class="tw-key">Strategy</span>
+                <span class="tw-key">Email</span>
+                <span class="tw-key">Content</span>
+                <span class="tw-key">Testing</span>
+              </div>
             </div>
           </div>
 
-          <aside class="method-card" aria-labelledby="method-heading">
-            <h3 id="method-heading">How I Approach Every Brand</h3>
-            <ol class="method-list">
-              <li>
-                <span class="method-num" aria-hidden="true">01</span>
-                <div>
-                  <strong>Research the Market</strong>
-                  <p>Map who buys, what drives demand, and how competitors show up.</p>
-                </div>
-              </li>
-              <li>
-                <span class="method-num" aria-hidden="true">02</span>
-                <div>
-                  <strong>Spot the Marketing Gap</strong>
-                  <p>Find one clear friction point across onboarding, retention or messaging.</p>
-                </div>
-              </li>
-              <li>
-                <span class="method-num" aria-hidden="true">03</span>
-                <div>
-                  <strong>Build &amp; Test the Campaign</strong>
-                  <p>Write the emails, channel cadence, rollout timeline and testing matrix.</p>
-                </div>
-              </li>
-            </ol>
-            <a class="card-link" href="about.html">More about me &amp; contact <span aria-hidden="true">&rarr;</span></a>
+          <aside class="envelope-card" aria-labelledby="approach-heading">
+            <div class="envelope-flap">
+              <span id="approach-heading">Campaign Notes</span>
+              <span>3-Step Lens</span>
+            </div>
+            <div class="envelope-note">
+              <ol>
+                <li><strong>Research the market:</strong> understand demand, audience habits and where competitors sound the same.</li>
+                <li><strong>Spot the gap:</strong> pick one clear growth, onboarding or retention opportunity.</li>
+                <li><strong>Build &amp; test:</strong> design the emails, channel cadence, rollout timeline and A/B experiments.</li>
+              </ol>
+            </div>
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;">
+              <span class="hand-note">With clear reasoning &amp; zero made-up stats</span>
+              <a class="btn" href="about.html">Full Bio</a>
+            </div>
           </aside>
         </div>
       </section>
 
-      <!-- 3. Signature Two-Column Split: How I'd Market It | Case Studies -->
-      <div class="showcase-split">
-        <!-- Left Column: What My Work Includes / How I'd Market It -->
-        <section class="bento-panel" aria-labelledby="work-heading">
-          <div class="panel-topbar">
-            <span class="section-kicker">Column 01 &middot; Speculative Campaigns</span>
-            <div class="panel-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+      <!-- 3. Signature Two-Column Split: Stacked Folders (How I'd Market It) | Chrome Tray (Case Studies) -->
+      <div class="two-col-showcase">
+        <!-- Left Column: Stacked File Folders — How I'd Market It -->
+        <section class="col-panel" aria-labelledby="folders-heading">
+          <div class="col-header">
+            <div class="star-heading">
+              <span class="star-icon" aria-hidden="true">&#10022;</span>
+              <h2 id="folders-heading">How I'd Market It</h2>
+              <span class="star-icon" aria-hidden="true">&#10022;</span>
+            </div>
+            <p class="col-subtitle">
+              All the kinds of market research and marketing campaigns I build inside my speculative proposals.
+            </p>
           </div>
 
-          <div class="showcase-header">
-            <h2 id="work-heading">How I'd Market It</h2>
-          </div>
-          <p class="showcase-intro">
-            My speculative campaign proposals cover the full range of marketing work &mdash; moving from market research to copy, channel plans and measurement.
-          </p>
-
-          <div class="work-tiles">
-            <article class="work-tile">
-              <div class="tile-visual" aria-hidden="true">
-                <span class="mini-pill">Research</span>
-                <div class="mini-bars">
-                  <span style="height:45%"></span>
-                  <span style="height:75%" class="is-hi"></span>
-                  <span style="height:60%"></span>
-                  <span style="height:95%" class="is-hi"></span>
-                </div>
-              </div>
-              <h3>Market Research</h3>
-              <p>Auditing category habits, customer barriers and competitor positioning before picking a channel.</p>
+          <div class="folder-stack">
+            <article class="folder-tab folder-kraft">
+              <span class="folder-ear">01 &middot; Research</span>
+              <h3>Market &amp; Audience Research</h3>
+              <p>Mapping customer segments, category triggers and competitor blind spots before writing a single line of copy.</p>
             </article>
 
-            <article class="work-tile">
-              <div class="tile-visual" aria-hidden="true">
-                <span class="mini-pill">3-Email Flow</span>
-                <div class="mini-rows">
-                  <div class="mini-row"><span>Day 0 &middot; Welcome</span><span>CTA</span></div>
-                  <div class="mini-row"><span>Day 3 &middot; Value</span><span>Proof</span></div>
-                </div>
-              </div>
-              <h3>Email &amp; Lifecycle</h3>
-              <p>Writing structured onboarding, retention and conversion sequences with subject lines and rationale.</p>
+            <article class="folder-tab folder-denim">
+              <span class="folder-ear">02 &middot; Lifecycle</span>
+              <h3>Email Sequences &amp; CRM</h3>
+              <p>Welcome, value and conversion flows with subject lines, preview text, clear CTAs and rationale for every email.</p>
             </article>
 
-            <article class="work-tile">
-              <div class="tile-visual tile-visual-dark" aria-hidden="true">
-                <span class="mini-pill">Cadence</span>
-                <div class="mini-quote">Sun Reveal &rarr; Mon Launch &rarr; Repeat</div>
-              </div>
+            <article class="folder-tab folder-kraft">
+              <span class="folder-ear">03 &middot; Organic</span>
               <h3>Social &amp; Content Loops</h3>
-              <p>Designing repeatable content formats that give audiences a clear reason to come back each week.</p>
+              <p>Repeatable weekly content calendars and hooks designed to turn attention into a habit rather than a one-off spike.</p>
             </article>
 
-            <article class="work-tile">
-              <div class="tile-visual" aria-hidden="true">
-                <span class="mini-pill">Clarity</span>
-                <div class="mini-rows">
-                  <div class="mini-row"><span>Jargon &rarr; Plain English</span><span>UK</span></div>
-                  <div class="mini-row"><span>Clear Offer &amp; Next Step</span><span>Trust</span></div>
-                </div>
-              </div>
-              <h3>Positioning &amp; Copy</h3>
-              <p>Turning complex offers &mdash; especially in financial services &mdash; into clear, scannable messaging.</p>
+            <article class="folder-tab folder-denim">
+              <span class="folder-ear">04 &middot; Messaging</span>
+              <h3>Positioning &amp; Plain-English Copy</h3>
+              <p>Translating complex products &mdash; especially UK pensions and financial services &mdash; into clear, trustworthy offers.</p>
             </article>
 
-            <article class="work-tile">
-              <div class="tile-visual" aria-hidden="true">
-                <span class="mini-pill">Weeks 1&ndash;4</span>
-                <div class="mini-rows">
-                  <div class="mini-row"><span>W1 Audit</span><span>W2 QA</span></div>
-                  <div class="mini-row"><span>W3 Launch</span><span>W4 Review</span></div>
-                </div>
-              </div>
-              <h3>Campaign Planning</h3>
-              <p>Mapping four-week rollout schedules with audience segments, channels and compliance checks.</p>
+            <article class="folder-tab folder-kraft">
+              <span class="folder-ear">05 &middot; Rollout</span>
+              <h3>4-Week Campaign Planning</h3>
+              <p>Structured launch timelines from audit and QA to full rollout, cohort review and compliance sign-off.</p>
             </article>
 
-            <article class="work-tile">
-              <div class="tile-visual tile-visual-dark" aria-hidden="true">
-                <span class="mini-pill">Experimentation</span>
-                <div class="mini-quote">Baseline &middot; A/B Test &middot; Guardrail</div>
-              </div>
-              <h3>Measurement &amp; Tests</h3>
-              <p>Defining meaningful metrics, unsubscribe guardrails and A/B hypotheses rather than vanity counts.</p>
+            <article class="folder-tab folder-denim">
+              <span class="folder-ear">06 &middot; Analytics</span>
+              <h3>Measurement &amp; A/B Testing</h3>
+              <p>Defining baseline metrics, unsubscribe guardrails and controlled tests so every campaign teaches something real.</p>
             </article>
           </div>
 
-          <div class="panel-footer-actions">
+          <div class="col-actions">
             <a class="btn" href="my-campaigns.html">View Proposals</a>
-            <a class="card-link" href="campaign-template.html">Open Proposal Template <span aria-hidden="true">&rarr;</span></a>
+            <a class="btn btn-secondary" href="campaign-template.html">Proposal Template</a>
           </div>
         </section>
 
-        <!-- Right Column: Case Studies Editorial Preview -->
-        <section class="bento-panel" aria-labelledby="casestudies-heading">
-          <div class="panel-topbar">
-            <span class="section-kicker">Column 02 &middot; Real Brand Breakdowns</span>
-            <div class="panel-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-          </div>
-
-          <div class="showcase-header">
-            <h2 id="casestudies-heading">Case Studies</h2>
-          </div>
-          <p class="showcase-intro">
-            Inside each teardown: what the brand wanted to achieve, how the strategy works, where the risks sit, and what I'd test next. Featured draft: <strong>Crumbl Cookies</strong>.
-          </p>
-
-          <div class="cs-rows">
-            <!-- Row 01 -->
-            <div class="cs-row">
-              <div class="cs-wine-box">
-                <span class="cs-step-label">Crumbl &middot; 01</span>
-                <h3>Goal &amp; Strategy</h3>
-                <p>Instead of marketing a static menu, Crumbl built scheduled scarcity directly into the product &mdash; rotating flavours every week with a Sunday reveal.</p>
-              </div>
-              <div class="cs-preview-box">
-                <span class="tag">Food &amp; Retail &middot; Draft</span>
-                <p style="font-size:0.84rem;margin:0;color:var(--text-muted);">
-                  Breaks down how camera-ready packaging, creator taste-tests and owned app alerts turn one menu change into a weekly media event.
-                </p>
-                <span style="font-size:0.76rem;font-weight:700;color:var(--accent);">Results: Placeholder for sourced figures</span>
-              </div>
+        <!-- Right Column: Metallic Chrome Tray — Case Studies -->
+        <section class="col-panel" aria-labelledby="tray-heading">
+          <div class="col-header">
+            <div class="star-heading">
+              <span class="star-icon" aria-hidden="true">&#10022;</span>
+              <h2 id="tray-heading">Case Studies</h2>
+              <span class="star-icon" aria-hidden="true">&#10022;</span>
             </div>
+            <p class="col-subtitle">
+              Real company marketing broken down step by step: goal, strategy, execution, risks and transferable lessons.
+            </p>
+          </div>
 
-            <!-- Row 02 -->
-            <div class="cs-row">
-              <div class="cs-preview-box">
-                <div class="cs-mini-grid" aria-label="Crumbl weekly loop summary">
-                  <div class="cs-mini-cell"><strong>1 &middot; Sun</strong>Menu reveal on social</div>
-                  <div class="cs-mini-cell"><strong>2 &middot; Mon</strong>Launch &amp; creator reviews</div>
-                  <div class="cs-mini-cell"><strong>3 &middot; Mid</strong>Discovery &amp; store visits</div>
-                  <div class="cs-mini-cell"><strong>4 &middot; End</strong>Last-chance urgency</div>
+          <div class="chrome-tray">
+            <div class="chrome-tray-inner">
+              <article class="tray-card">
+                <div class="tray-card-top">
+                  <span class="tag">Food &amp; Retail &middot; Draft</span>
+                  <span class="hand-note" style="font-size:1.05rem;">#01</span>
                 </div>
-              </div>
-              <div class="cs-wine-box">
-                <span class="cs-step-label">Crumbl &middot; 02</span>
-                <h3>The Weekly Loop</h3>
-                <p>A predictable seven-day rhythm removes creative guesswork and gives independent food creators a fresh reason to film every Monday.</p>
-              </div>
-            </div>
+                <h3>Crumbl: Goal &amp; Strategy</h3>
+                <p>How a weekly rotating cookie menu and Sunday social reveal turn routine product updates into scheduled scarcity.</p>
+              </article>
 
-            <!-- Row 03 -->
-            <div class="cs-row">
-              <div class="cs-wine-box">
-                <span class="cs-step-label">Crumbl &middot; 03</span>
-                <h3>My Take &amp; Lessons</h3>
-                <p>Evaluates algorithm risk and novelty fatigue, then translates three core mechanics into plain-English UK financial services communications.</p>
-              </div>
-              <div class="cs-preview-box">
-                <div class="mini-rows">
-                  <div class="mini-row"><span>What Works</span><span>Product = Calendar</span></div>
-                  <div class="mini-row"><span>Key Risk</span><span>Platform Reliance</span></div>
-                  <div class="mini-row"><span>What I'd Test</span><span>Flavour-Tag CRM</span></div>
+              <article class="tray-card">
+                <div class="tray-card-top">
+                  <span class="tag tag-neutral">The Weekly Loop</span>
+                  <span class="hand-note" style="font-size:1.05rem;">7-day rhythm</span>
                 </div>
-              </div>
+                <h3>Creator &amp; Owned-Channel Flywheel</h3>
+                <div class="tray-mini-loop" aria-label="Weekly loop stages">
+                  <span><strong>Sun:</strong> Menu reveal</span>
+                  <span><strong>Mon:</strong> Creator reviews</span>
+                  <span><strong>Mid:</strong> Store visits</span>
+                  <span><strong>End:</strong> Last-chance push</span>
+                </div>
+              </article>
+
+              <article class="tray-card">
+                <div class="tray-card-top">
+                  <span class="tag">My Take &amp; Lessons</span>
+                  <span class="hand-note" style="font-size:1.05rem;">UK Finance</span>
+                </div>
+                <h3>Risks &amp; What I'd Borrow</h3>
+                <p>Algorithm dependence and novelty fatigue &mdash; plus how predictable cadence and owned alerts translate to UK pensions &amp; savings.</p>
+              </article>
+
+              <article class="tray-card" style="background:var(--kraft-soft);border-style:dashed;">
+                <div class="tray-card-top">
+                  <span class="tag tag-neutral">Financial Services &middot; Soon</span>
+                  <span class="hand-note" style="font-size:1.05rem;">#02</span>
+                </div>
+                <h3>UK Digital Banking Breakdown</h3>
+                <p>In research: how plain-English product nudges and owned messaging turn everyday saving into a clear habit.</p>
+              </article>
             </div>
           </div>
 
-          <div class="panel-footer-actions">
-            <a class="btn" href="crumbl.html">Read Crumbl Study</a>
-            <a class="card-link" href="case-studies.html">All Case Studies <span aria-hidden="true">&rarr;</span></a>
+          <div class="col-actions">
+            <a class="btn" href="crumbl.html">Read Crumbl Case Study</a>
+            <a class="btn btn-secondary" href="case-studies.html">All Case Studies</a>
           </div>
         </section>
       </div>
 
-      <!-- 4. Bottom Wine Strip: Explore Playbooks & Sectors -->
-      <section class="bento-panel bento-wine" aria-labelledby="explore-heading">
-        <div class="strip-heading">
-          <span class="script-accent">Explore</span>
-          <h2 id="explore-heading">Live Pages &amp; Next Up</h2>
+      <!-- 4. Spiral Notebook Strip (Quick Jump to Pages) -->
+      <section class="notebooks-section" aria-labelledby="notebooks-heading">
+        <div class="star-heading">
+          <span class="star-icon" aria-hidden="true">&#10022;</span>
+          <h2 id="notebooks-heading" style="margin:0;">Featured Notebooks</h2>
+          <span class="star-icon" aria-hidden="true">&#10022;</span>
         </div>
+        <p class="col-subtitle">Jump straight into the live pages and reusable campaign template.</p>
 
-        <div class="strip-grid">
-          <a class="strip-card" href="crumbl.html">
-            <span class="strip-card-kicker">Case Study &middot; Draft</span>
+        <div class="notebook-grid">
+          <a class="notebook-card" href="crumbl.html">
+            <span class="tag">Case Study &middot; Draft</span>
             <h3>Crumbl Cookies</h3>
-            <p>Weekly menu loop, social flywheel, critical risks and financial services takeaways.</p>
-            <span class="strip-card-cta">Read breakdown &rarr;</span>
+            <p>Full seven-part teardown with draft verification notice, sourced-results placeholder and weekly loop table.</p>
+            <span class="notebook-cta">Open case study &rarr;</span>
           </a>
 
-          <a class="strip-card" href="campaign-template.html">
-            <span class="strip-card-kicker">Campaign Blueprint</span>
-            <h3>Proposal Template</h3>
-            <p>Reusable pitch structure with audience table, 3 styled email mockups and measurement plan.</p>
-            <span class="strip-card-cta">Open template &rarr;</span>
+          <a class="notebook-card" href="campaign-template.html">
+            <span class="tag tag-neutral">Reusable Blueprint</span>
+            <h3>Campaign Template</h3>
+            <p>Snapshot, opportunity, audience table, 3 styled email mockups, 4-week timeline and measurement plan.</p>
+            <span class="notebook-cta">Open template &rarr;</span>
           </a>
 
-          <a class="strip-card" href="my-campaigns.html">
-            <span class="strip-card-kicker">Financial Services &middot; Soon</span>
-            <h3>Workplace Pensions</h3>
-            <p>Upcoming lifecycle onboarding campaign focused on plain-English member engagement.</p>
-            <span class="strip-card-cta">See campaign queue &rarr;</span>
-          </a>
-
-          <a class="strip-card" href="about.html">
-            <span class="strip-card-kicker">Background &amp; Contact</span>
-            <h3>About Ritul</h3>
-            <p>Economics, sports management, Diligenta pensions experience and UK marketing roles.</p>
-            <span class="strip-card-cta">Get in touch &rarr;</span>
+          <a class="notebook-card" href="my-campaigns.html">
+            <span class="tag">Financial Services</span>
+            <h3>Upcoming Campaigns</h3>
+            <p>Next in progress: a speculative workplace pension onboarding sequence written in plain English.</p>
+            <span class="notebook-cta">See campaign queue &rarr;</span>
           </a>
         </div>
       </section>
+
+      <!-- 5. Torn Denim FAQ + Polaroid CONTACTS -->
+      <div class="faq-contact-split">
+        <section class="faq-paper" aria-labelledby="faq-heading">
+          <h2 id="faq-heading">FAQ</h2>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>What kinds of marketing work are featured here?</summary>
+              <p>Market research teardowns of real companies alongside speculative campaigns covering audience strategy, lifecycle email sequences, content loops, positioning and A/B test plans.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Are the campaign proposals real client projects?</summary>
+              <p>No &mdash; every proposal in "How I'd Market It" is independent speculative work created to demonstrate how I think and plan. None are affiliated with or endorsed by the brands shown.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Why are there placeholders instead of metrics?</summary>
+              <p>I never invent statistics or fake client results. Case-study figures stay as placeholders until backed by verified primary sources, and campaign targets are always framed relative to a real baseline.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary>What UK roles are you looking for?</summary>
+              <p>Entry-level marketing, market research, CRM, lifecycle email, customer communications and financial services marketing roles across the UK.</p>
+            </details>
+          </div>
+        </section>
+
+        <section class="contacts-block" aria-labelledby="contacts-heading">
+          <h2 id="contacts-heading">Contacts</h2>
+          <div class="contact-polaroid">
+            <div class="contact-polaroid-photo">
+              <span class="contact-monogram" aria-hidden="true">RS</span>
+              <span>Ritul Sawant &middot; Scotland, UK</span>
+            </div>
+            <p class="hand-note" style="margin:0.65rem 0 0;font-size:1.2rem;">Let's talk marketing &amp; market research</p>
+          </div>
+          <p class="muted" style="font-size:0.86rem;margin:0 auto 0.6rem;">Get in touch (replace placeholder links before sharing):</p>
+          <div class="contact-pills">
+            <a class="btn" href="mailto:ritul.sawant@example.com">Email &middot; Placeholder</a>
+            <a class="btn" href="https://www.linkedin.com/in/your-profile-placeholder" target="_blank" rel="noopener noreferrer">LinkedIn &middot; Placeholder</a>
+          </div>
+        </section>
+      </div>
     </div>
   </main>
 
