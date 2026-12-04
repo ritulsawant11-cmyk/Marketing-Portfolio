@@ -1,4 +1,5 @@
-/* Minimal vanilla JS for mobile navigation and optional card tag filtering.
+/* Minimal vanilla JS for mobile navigation and sector tag filtering
+   (including ?sector= URL query support from homepage sector cards).
    The site remains fully readable and navigable if JavaScript is disabled. */
 
 (function () {
@@ -21,7 +22,6 @@
       navToggle.setAttribute("aria-expanded", String(isOpen));
     });
 
-    // Close menu with Escape key for keyboard accessibility
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape" && navLinks.classList.contains("is-open")) {
         closeNav();
@@ -29,13 +29,12 @@
       }
     });
 
-    // Close menu when a link is selected on small viewports
     navLinks.querySelectorAll("a").forEach((link) => {
       link.addEventListener("click", closeNav);
     });
   }
 
-  // Optional tag filter for card grids (used on case-studies.html and my-campaigns.html)
+  // Sector filter for card grids (case-studies.html and my-campaigns.html)
   const filterBar = document.querySelector("[data-filter-bar]");
   const cardGrid = document.querySelector("[data-filter-grid]");
 
@@ -43,20 +42,40 @@
     const buttons = Array.from(filterBar.querySelectorAll("[data-filter]"));
     const cards = Array.from(cardGrid.querySelectorAll("[data-category]"));
 
+    const applyFilter = (selected) => {
+      const matched = buttons.some((b) => b.getAttribute("data-filter") === selected);
+      const active = matched ? selected : "all";
+
+      buttons.forEach((btn) => {
+        btn.setAttribute("aria-pressed", String(btn.getAttribute("data-filter") === active));
+      });
+
+      cards.forEach((card) => {
+        const category = card.getAttribute("data-category");
+        card.hidden = !(active === "all" || category === active);
+      });
+    };
+
     buttons.forEach((button) => {
       button.addEventListener("click", () => {
         const selected = button.getAttribute("data-filter");
+        applyFilter(selected);
 
-        buttons.forEach((btn) => {
-          btn.setAttribute("aria-pressed", String(btn === button));
-        });
-
-        cards.forEach((card) => {
-          const category = card.getAttribute("data-category");
-          const visible = selected === "all" || category === selected;
-          card.hidden = !visible;
-        });
+        // Keep URL query cleanly in sync without reloading
+        const url = new URL(window.location.href);
+        if (selected === "all") {
+          url.searchParams.delete("sector");
+        } else {
+          url.searchParams.set("sector", selected);
+        }
+        window.history.replaceState({}, "", url);
       });
     });
+
+    // Apply initial ?sector= filter if linked from homepage sector cards
+    const initialSector = new URLSearchParams(window.location.search).get("sector");
+    if (initialSector) {
+      applyFilter(initialSector.toLowerCase());
+    }
   }
 })();

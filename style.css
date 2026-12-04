@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Ritul Sawant — Retro Editorial Oxblood & Rose Poster-Grid Portfolio
+   Marketing Lab — Retro Editorial Oxblood & Rose Poster-Grid Stylesheet
    Deep oxblood burgundy (#5d161b), dusty rose-mauve grid frame (#b88887),
    warm paper slides (#f7f4f3), curvy retro display typography + airy sans.
    Plain HTML/CSS/JS, mobile-first, no build step.
@@ -415,7 +415,7 @@ li + li {
     var(--paper);
 }
 
-/* 1. Hero Oxblood Poster ("PORTFOLIO / RITUL / SAWANT") */
+/* 1. Hero Oxblood Poster */
 .hero-poster {
   padding: 1.8rem 1.5rem 1.6rem;
 }
@@ -1609,11 +1609,160 @@ tbody th {
   margin-bottom: 0;
 }
 
-.contact-list {
+/* Four Sector Cards (Homepage) */
+.sector-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.9rem;
+  margin-top: 1rem;
+}
+
+.sector-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.65rem;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-top: 4px solid var(--oxblood);
+  padding: 1.15rem 1.1rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.sector-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(45, 14, 17, 0.1);
+}
+
+.sector-card-kicker {
+  font-family: var(--font-thin);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--oxblood-mid);
+}
+
+.sector-card h3 {
+  font-family: var(--font-display);
+  font-variation-settings: "SOFT" 100, "WONK" 1;
+  font-size: 1.45rem;
+  color: var(--oxblood);
+  text-transform: uppercase;
+  margin: 0.15rem 0 0.35rem;
+}
+
+.sector-card p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.sector-card-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.85rem;
+  gap: 0.45rem 0.9rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--border);
+  font-family: var(--font-thin);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* Roadmap List (Homepage) */
+.roadmap-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.84rem;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+}
+
+.roadmap-table th,
+.roadmap-table td {
+  padding: 0.62rem 0.72rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.roadmap-table thead th {
+  background: var(--oxblood);
+  color: #ffffff;
+  font-size: 0.68rem;
+}
+
+.roadmap-table tbody th {
+  width: 22%;
+  background: var(--blush-soft);
+  color: var(--oxblood);
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* 4-Circle Highlights Grid */
+.highlights-circles-4 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  justify-items: center;
   margin-top: 1rem;
+}
+
+.highlights-circles-4 .highlight-circle {
+  width: 132px;
+  height: 132px;
+  font-size: 0.8rem;
+}
+
+/* Sample Social Post Mockups (Campaign Template) */
+.social-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-top: 1.1rem;
+}
+
+.social-mockup {
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  display: flex;
+  flex-direction: column;
+}
+
+.social-head {
+  background: var(--blush-soft);
+  border-bottom: 1px solid var(--border);
+  padding: 0.65rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-thin);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--oxblood);
+}
+
+.social-body {
+  padding: 1rem;
+  display: grid;
+  gap: 0.55rem;
+  font-size: 0.9rem;
+}
+
+.social-body p {
+  margin: 0;
+}
+
+/* Bottom Page Navigation Band (Next Research / More Campaigns) */
+.next-nav-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
 }
 
 /* Footer */
@@ -1694,6 +1843,14 @@ tbody th {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .sector-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .social-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
   .loop-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -1734,6 +1891,10 @@ tbody th {
 
   .poster-row {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sector-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 
   .work-grid {

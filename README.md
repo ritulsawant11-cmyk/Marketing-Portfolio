@@ -1,18 +1,16 @@
-# Ritul Sawant — Marketing Portfolio
+# Marketing Lab — Market Research & Campaign Ideas
 
-A lightweight, static marketing portfolio built with plain HTML, CSS and minimal vanilla JavaScript. No frameworks and no build step — ready to deploy directly to Vercel from GitHub.
+A lightweight, static site built with plain HTML, CSS and minimal vanilla JavaScript across four sectors: **Food, Fashion, Finance and Sports**. No frameworks and no build step — deploys directly to Vercel from GitHub.
 
-## Files
+## Pages
 
-- `index.html` — Home page with hero pitch and cards linking to Case Studies and How I'd Market It.
-- `case-studies.html` — Filterable card grid of marketing case studies.
-- `crumbl.html` — Draft Crumbl Cookies case study with Weekly Loop diagram/table and sourced-results placeholders.
-- `my-campaigns.html` — Filterable card grid of speculative campaign proposals.
-- `campaign-template.html` — Reusable speculative campaign blueprint with 3 styled email mockups, timeline and measurement table.
-- `about.html` — Short bio and placeholder contact links.
-- `style.css` — Shared mobile-first responsive stylesheet with raspberry pink accent (`#b4236b`).
-- `script.js` — Minimal vanilla JS for mobile navigation toggle and card filtering.
-- `favicon.svg` — Lightweight SVG monogram favicon placeholder.
+- `index.html` — Overview hero, four sector cards (linking to filtered lists), Market Research & How I'd Market It paths, What I Create, Highlights, and Sector Roadmap.
+- `case-studies.html` — **Market Research** filterable index (All, Food, Fashion, Finance, Sports).
+- `crumbl.html` — Draft Crumbl Cookies market research teardown (Food).
+- `research-template.html` — Reusable 10-section market research template.
+- `my-campaigns.html` — **How I'd Market It** filterable index of speculative, independent campaign proposals.
+- `campaign-template.html` — Reusable speculative campaign blueprint (brand & goal, audience insight, core idea, 6-channel plan, 4-week rollout, sample emails, sample social posts, tests, proposed metrics, risks).
+- `about.html` — Short **About This Site** guide explaining what the site covers and its editorial standards.
 
 ## Local Preview
 
