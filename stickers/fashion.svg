@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Cute handbag and ribbon bow fashion sticker">
+  <!-- Die-cut white sticker backing -->
+  <path d="M35 34c0-11 6-18 13-18s13 7 13 18h10c4 0 7 3 8 7l4 31c1 5-3 10-8 10H21c-5 0-9-5-8-10l4-31c1-4 4-7 8-7h10z" fill="#ffffff" stroke="#ffffff" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M77 18l2 4.5 4.5 2-4.5 2-2 4.5-2-4.5-4.5-2 4.5-2z" fill="#ffffff" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Bag handle -->
+  <path d="M36 37c0-10 5-17 12-17s12 7 12 17" fill="none" stroke="#5d161b" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Cute trapezoid handbag body -->
+  <path d="M24 37h48c3 0 5.5 2.2 6 5.2l3.8 29c.6 4.4-2.8 8.3-7.2 8.3H21.4c-4.4 0-7.8-3.9-7.2-8.3l3.8-29c.5-3 3-5.2 6-5.2z" fill="#f3b6c3" stroke="#5d161b" stroke-width="2.6" stroke-linejoin="round"/>
+  <!-- Top flap -->
+  <path d="M18.5 44c9 9 50 9 59 0" fill="none" stroke="#5d161b" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Cute coquette ribbon bow on front -->
+  <path d="M48 50c-5-7-15-8-16-1-1 6 8 7 16 1z" fill="#5d161b"/>
+  <path d="M48 50c5-7 15-8 16-1 1 6-8 7-16 1z" fill="#5d161b"/>
+  <path d="M46 52l-6 12M50 52l6 12" stroke="#5d161b" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="48" cy="50.5" r="4" fill="#fff6eb" stroke="#5d161b" stroke-width="2"/>
+  <!-- Tiny cute heart charm -->
+  <path d="M28 69c-2.5-2.5-5.5-.5-5.5 1.8 0 2.6 5.5 5.4 5.5 5.4s5.5-2.8 5.5-5.4c0-2.3-3-4.3-5.5-1.8z" fill="#fff6eb" stroke="#5d161b" stroke-width="1.6"/>
+  <!-- Corner sparkle -->
+  <path d="M77 18l2 4.5 4.5 2-4.5 2-2 4.5-2-4.5-4.5-2 4.5-2z" fill="#f3c969" stroke="#5d161b" stroke-width="1.8" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Cute trophy cup sports sticker">
+  <!-- Die-cut white sticker backing -->
+  <path d="M24 22h48v22c0 14-10 24-24 24S24 58 24 44V22z" fill="#ffffff" stroke="#ffffff" stroke-width="14" stroke-linejoin="round"/>
+  <rect x="30" y="72" width="36" height="12" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="9"/>
+  <!-- Trophy handles -->
+  <path d="M27 29h-9c-2 0-3 2-2.5 5 1 7 5.5 12 12.5 13" fill="none" stroke="#5d161b" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M69 29h9c2 0 3 2 2.5 5-1 7-5.5 12-12.5 13" fill="none" stroke="#5d161b" stroke-width="4.2" stroke-linecap="round"/>
+  <!-- Stem & Base -->
+  <rect x="43" y="61" width="10" height="12" fill="#f3c969" stroke="#5d161b" stroke-width="2.4"/>
+  <rect x="31" y="71" width="34" height="11" rx="4" fill="#5d161b" stroke="#5d161b" stroke-width="2.2"/>
+  <rect x="38" y="74.5" width="20" height="4" rx="2" fill="#f3b6c3"/>
+  <!-- Cup body -->
+  <path d="M26 22h44v21c0 12.5-9.8 22-22 22S26 55.5 26 43V22z" fill="#f3c969" stroke="#5d161b" stroke-width="2.6" stroke-linejoin="round"/>
+  <!-- Cute smiling star emblem -->
+  <path d="M48 30l3.2 6.6 7.3 1-5.3 5.1 1.3 7.3-6.5-3.4-6.5 3.4 1.3-7.3-5.3-5.1 7.3-1z" fill="#fff6eb" stroke="#5d161b" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="45.8" cy="40.5" r="1.4" fill="#5d161b"/>
+  <circle cx="50.2" cy="40.5" r="1.4" fill="#5d161b"/>
+  <path d="M46.4 43.2c1 1.2 2.2 1.2 3.2 0" fill="none" stroke="#5d161b" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Corner sparkle -->
+  <path d="M18 16l2 4.5 4.5 2-4.5 2-2 4.5-2-4.5-4.5-2 4.5-2z" fill="#f3b6c3" stroke="#5d161b" stroke-width="1.7" stroke-linejoin="round"/>
+</svg>

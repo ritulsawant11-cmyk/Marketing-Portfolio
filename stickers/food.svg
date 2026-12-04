@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Cute cookie food sticker">
+  <!-- Die-cut white sticker backing -->
+  <circle cx="48" cy="50" r="37" fill="#ffffff" stroke="#ffffff" stroke-width="6"/>
+  <path d="M74 16l2.5 5.5 5.5 2.5-5.5 2.5-2.5 5.5-2.5-5.5-5.5-2.5 5.5-2.5z" fill="#ffffff" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Cookie base -->
+  <circle cx="48" cy="50" r="32" fill="#e6b788" stroke="#5d161b" stroke-width="2.6"/>
+  <!-- Pink scalloped frosting -->
+  <path d="M23 48c2-11 11-22 25-22 15 0 24 10 25 22-3 4-7 2-10 5-3 3-5 7-10 6-4-1-6-4-10-3-4 1-6 5-11 4-5-1-6-6-9-12z" fill="#f3b6c3" stroke="#5d161b" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Cute smiling face on frosting -->
+  <circle cx="40" cy="43" r="2.6" fill="#5d161b"/>
+  <circle cx="56" cy="43" r="2.6" fill="#5d161b"/>
+  <circle cx="39.2" cy="42.1" r="0.9" fill="#ffffff"/>
+  <circle cx="55.2" cy="42.1" r="0.9" fill="#ffffff"/>
+  <ellipse cx="35.5" cy="46.5" rx="3.2" ry="1.8" fill="#e07a94" opacity="0.65"/>
+  <ellipse cx="60.5" cy="46.5" rx="3.2" ry="1.8" fill="#e07a94" opacity="0.65"/>
+  <path d="M44 46.5c1.6 2.6 6.4 2.6 8 0" fill="none" stroke="#5d161b" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Sprinkles & chocolate chips -->
+  <rect x="33" y="33" width="6" height="2.6" rx="1.3" transform="rotate(-24 36 34)" fill="#5d161b"/>
+  <rect x="52" y="31" width="6" height="2.6" rx="1.3" transform="rotate(22 55 32)" fill="#fff6eb"/>
+  <rect x="44" y="32" width="5.5" height="2.5" rx="1.25" transform="rotate(-10 47 33)" fill="#f3c969"/>
+  <circle cx="34" cy="64" r="3.4" fill="#5d161b"/>
+  <circle cx="50" cy="68" r="3.8" fill="#5d161b"/>
+  <circle cx="64" cy="61" r="3.2" fill="#5d161b"/>
+  <!-- Corner sparkle -->
+  <path d="M74 16l2.5 5.5 5.5 2.5-5.5 2.5-2.5 5.5-2.5-5.5-5.5-2.5 5.5-2.5z" fill="#f3c969" stroke="#5d161b" stroke-width="1.8" stroke-linejoin="round"/>
+</svg>

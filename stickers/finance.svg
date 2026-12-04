@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Cute piggy bank and coin finance sticker">
+  <!-- Die-cut white sticker backing -->
+  <circle cx="48" cy="23" r="12" fill="#ffffff" stroke="#ffffff" stroke-width="7"/>
+  <ellipse cx="48" cy="57" rx="31" ry="23" fill="#ffffff" stroke="#ffffff" stroke-width="10"/>
+  <rect x="26" y="72" width="12" height="12" rx="5" fill="#ffffff" stroke="#ffffff" stroke-width="7"/>
+  <rect x="58" y="72" width="12" height="12" rx="5" fill="#ffffff" stroke="#ffffff" stroke-width="7"/>
+  <!-- Golden coin dropping in -->
+  <circle cx="48" cy="23" r="10.5" fill="#f3c969" stroke="#5d161b" stroke-width="2.4"/>
+  <text x="48" y="27" text-anchor="middle" fill="#5d161b" font-family="Georgia, serif" font-size="13" font-weight="900">£</text>
+  <!-- Cute ears -->
+  <path d="M28 42l-4-11 12 5z" fill="#f3b6c3" stroke="#5d161b" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M68 42l4-11-12 5z" fill="#f3b6c3" stroke="#5d161b" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Curly tail -->
+  <path d="M78 55c5-1 7-6 3-8-3-1-5 2-2 4" fill="none" stroke="#5d161b" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Little feet -->
+  <rect x="28" y="71" width="10" height="11" rx="4" fill="#e89db0" stroke="#5d161b" stroke-width="2.4"/>
+  <rect x="58" y="71" width="10" height="11" rx="4" fill="#e89db0" stroke="#5d161b" stroke-width="2.4"/>
+  <!-- Piggy body -->
+  <ellipse cx="48" cy="57" rx="29" ry="21" fill="#f3b6c3" stroke="#5d161b" stroke-width="2.6"/>
+  <!-- Coin slot -->
+  <line x1="41" y1="41" x2="55" y2="41" stroke="#5d161b" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Cute eyes & rosy cheeks -->
+  <circle cx="36" cy="54" r="2.6" fill="#5d161b"/>
+  <circle cx="60" cy="54" r="2.6" fill="#5d161b"/>
+  <circle cx="35.2" cy="53.1" r="0.9" fill="#ffffff"/>
+  <circle cx="59.2" cy="53.1" r="0.9" fill="#ffffff"/>
+  <ellipse cx="30.5" cy="59" rx="3.2" ry="1.8" fill="#d96b88" opacity="0.6"/>
+  <ellipse cx="65.5" cy="59" rx="3.2" ry="1.8" fill="#d96b88" opacity="0.6"/>
+  <!-- Snout -->
+  <ellipse cx="48" cy="60" rx="8.5" ry="6" fill="#fff6eb" stroke="#5d161b" stroke-width="2.2"/>
+  <circle cx="45.2" cy="60" r="1.5" fill="#5d161b"/>
+  <circle cx="50.8" cy="60" r="1.5" fill="#5d161b"/>
+  <!-- Tiny sparkle -->
+  <path d="M76 22l1.8 4 4 1.8-4 1.8-1.8 4-1.8-4-4-1.8 4-1.8z" fill="#fff6eb" stroke="#5d161b" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>
