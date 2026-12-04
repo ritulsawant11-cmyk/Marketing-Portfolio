@@ -618,7 +618,7 @@ li + li {
   margin: 0 0 0 0.85rem;
   border-left: 1.5px solid var(--oxblood);
   display: grid;
-  gap: 0.42rem;
+  gap: 0.6rem;
   width: calc(100% - 0.85rem);
   max-width: none;
 }
@@ -632,7 +632,7 @@ li + li {
   content: "";
   position: absolute;
   left: -0.85rem;
-  top: 50%;
+  top: 0.78rem;
   width: 0.85rem;
   height: 1.5px;
   background: var(--oxblood);
@@ -648,6 +648,22 @@ li + li {
   text-transform: uppercase;
   padding: 0.28rem 0.78rem;
   border-radius: 999px;
+  text-decoration: none;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+a.branch-pill:hover {
+  background: var(--oxblood-dark);
+  color: #ffffff;
+  transform: translateX(2px);
+}
+
+.branch-outcome {
+  display: block;
+  font-size: 0.76rem;
+  line-height: 1.35;
+  color: var(--text);
+  margin: 0.22rem 0 0 0.15rem;
 }
 
 /* 3A. THE CASE Slide (Case Studies — Two Mini Visual Mosaic Grids!) */
@@ -851,8 +867,8 @@ li + li {
 }
 
 .highlight-circle {
-  width: 112px;
-  height: 112px;
+  width: 118px;
+  height: 118px;
   border-radius: 50%;
   display: flex;
   flex-direction: column;
@@ -860,20 +876,29 @@ li + li {
   justify-content: center;
   text-align: center;
   padding: 0.75rem;
-  font-family: var(--font-thin);
-  font-size: 0.7rem;
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
   font-weight: 700;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
-  line-height: 1.25;
+  letter-spacing: 0;
+  line-height: 1.24;
   border: 2px solid var(--oxblood);
   background: var(--surface);
   color: var(--oxblood);
+  text-decoration: none;
   box-shadow: 0 4px 10px rgba(45, 14, 17, 0.08);
+  transition: transform 0.15s ease;
+}
+
+a.highlight-circle:hover {
+  transform: translateY(-2px);
 }
 
 .highlight-circle-solid {
   background: var(--oxblood);
+  color: #ffffff;
+}
+
+a.highlight-circle-solid:hover {
   color: #ffffff;
 }
 
@@ -883,13 +908,8 @@ li + li {
   color: var(--ink);
 }
 
-.highlight-circle small {
-  display: block;
-  font-size: 0.6rem;
-  font-weight: 500;
-  opacity: 0.82;
-  margin-top: 0.2rem;
-  letter-spacing: 0.04em;
+a.highlight-circle-blush:hover {
+  color: var(--ink);
 }
 
 /* 4B. NEXT UP & CONTACT Slide (Replaces EDUCATION — Two Dark Cards Side by Side!) */
@@ -1224,6 +1244,79 @@ li + li {
 .placeholder-box p:last-child,
 .placeholder-box ul:last-child {
   margin-bottom: 0;
+}
+
+/* Case Study Top Summary Box & Bottom Contact CTA Band */
+.summary-box {
+  background: var(--blush-soft);
+  border: 1px solid var(--border-strong);
+  border-left: 4px solid var(--oxblood);
+  padding: 1.05rem 1.25rem;
+  margin-top: 1.15rem;
+  max-width: var(--prose-width);
+}
+
+.summary-box-title {
+  font-family: var(--font-thin);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--oxblood);
+  margin: 0 0 0.5rem;
+}
+
+.summary-box ul {
+  margin: 0;
+  padding-left: 1.2rem;
+  font-size: 0.93rem;
+}
+
+.header-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 1.15rem;
+}
+
+.email-copy-box {
+  background: var(--paper);
+  border: 1px solid var(--border);
+  padding: 0.95rem 1.05rem;
+  font-size: 0.91rem;
+  line-height: 1.58;
+}
+
+.email-copy-box p {
+  margin: 0 0 0.65rem;
+}
+
+.email-copy-box p:last-child {
+  margin-bottom: 0;
+}
+
+.contact-cta-band {
+  background: var(--oxblood);
+  color: #ffffff;
+  padding: 1.45rem 1.5rem;
+  margin-top: 2.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.contact-cta-band h2 {
+  color: #ffffff;
+  font-size: 1.45rem;
+  margin: 0 0 0.25rem;
+}
+
+.contact-cta-band p {
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0;
+  font-size: 0.92rem;
 }
 
 /* Tables */
