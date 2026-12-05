@@ -1,31 +1,31 @@
 /* ==========================================================================
-   Marketing Lab — Retro Editorial Oxblood & Rose Poster-Grid Stylesheet
-   Deep oxblood burgundy (#5d161b), dusty rose-mauve grid frame (#b88887),
-   warm paper slides (#f7f4f3), curvy retro display typography + airy sans.
+   Marketing Lab — Butter Yellow, Baby Blue & Burgundy Poster-Grid Stylesheet
+   Deep burgundy (#611523), baby blue grid frame (#a9cae8 / #d4e6f6),
+   butter-yellow & cream paper slides (#fefae8 / #fcf3cf), retro display + sans.
    Plain HTML/CSS/JS, mobile-first, no build step.
    ========================================================================== */
 
 :root {
-  /* Oxblood & Dusty-Rose Palette */
-  --mauve-frame: #b88887;
-  --mauve-bg: #c9a1a0;
-  --oxblood: #5d161b;
-  --oxblood-dark: #420e12;
-  --oxblood-mid: #7a2128;
-  --blush-soft: #f5e9ea;
-  --blush-tint: #ead4d5;
-  --paper: #f8f5f4;
+  /* Butter Yellow, Baby Blue & Burgundy Palette */
+  --mauve-frame: #a9cae8;
+  --mauve-bg: #d4e6f6;
+  --oxblood: #611523;
+  --oxblood-dark: #450c17;
+  --oxblood-mid: #7d1e30;
+  --blush-soft: #fcf3cf;
+  --blush-tint: #c5def4;
+  --paper: #fefae8;
   --surface: #ffffff;
 
   /* Ink & Borders */
-  --ink: #1d1415;
-  --text: #271d1e;
-  --text-muted: #5c4b4d;
-  --border: #e3d5d5;
-  --border-strong: #c8b0b1;
+  --ink: #1e1417;
+  --text: #291c20;
+  --text-muted: #584c50;
+  --border: #e6ddb8;
+  --border-strong: #b9cde0;
 
   /* Draft Notice */
-  --notice-bg: #fff8e6;
+  --notice-bg: #fff8df;
   --notice-border: #c58a1c;
   --notice-text: #563906;
 
@@ -37,7 +37,7 @@
   /* Sizing */
   --max-width: 1120px;
   --prose-width: 70ch;
-  --shadow-slide: 0 8px 24px rgba(45, 14, 17, 0.14);
+  --shadow-slide: 0 8px 24px rgba(34, 20, 32, 0.12);
 }
 
 /* Base Reset */
@@ -126,7 +126,7 @@ a:hover {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(248, 245, 244, 0.96);
+  background: rgba(254, 250, 232, 0.96);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border-strong);
@@ -397,8 +397,8 @@ li + li {
 
 .poster-slide-oxblood {
   background:
-    radial-gradient(circle at 22% 30%, rgba(145, 42, 50, 0.35), transparent 52%),
-    radial-gradient(circle at 80% 75%, rgba(40, 6, 9, 0.45), transparent 55%),
+    radial-gradient(circle at 22% 30%, rgba(145, 38, 56, 0.35), transparent 52%),
+    radial-gradient(circle at 80% 75%, rgba(40, 6, 12, 0.45), transparent 55%),
     var(--oxblood);
   color: #ffffff;
 }
@@ -411,7 +411,8 @@ li + li {
 
 .poster-slide-blush {
   background:
-    radial-gradient(ellipse at 50% 105%, rgba(126, 46, 52, 0.38) 0%, rgba(184, 136, 135, 0.2) 45%, transparent 75%),
+    radial-gradient(ellipse at 20% 105%, rgba(169, 202, 232, 0.5) 0%, transparent 60%),
+    radial-gradient(ellipse at 82% 100%, rgba(246, 227, 161, 0.55) 0%, transparent 62%),
     var(--paper);
 }
 
@@ -477,7 +478,7 @@ li + li {
   font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: #f3c8cb;
+  color: #f7e49e;
   margin-bottom: 0.45rem;
 }
 
@@ -519,7 +520,7 @@ li + li {
   font-size: 0.74rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #f3c8cb;
+  color: #f7e49e;
 }
 
 /* 2A. ABOUT ME Slide (White Split Poster) */
@@ -559,7 +560,7 @@ li + li {
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #f3c8cb;
+  color: #f7e49e;
 }
 
 .about-panel-quote {
@@ -745,7 +746,7 @@ a.branch-pill:hover {
 }
 
 .mosaic-cell-dark strong {
-  color: #f3c8cb;
+  color: #f7e49e;
 }
 
 .slide-actions {
@@ -816,7 +817,7 @@ a.branch-pill:hover {
 }
 
 .story-frame-mid .story-step {
-  color: #f3c8cb;
+  color: #f7e49e;
 }
 
 .story-frame h3 {
@@ -936,7 +937,7 @@ a.highlight-circle-blush:hover {
   font-size: 0.72rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #f3c8cb;
+  color: #f7e49e;
 }
 
 .dark-feature-card h3 {
@@ -970,7 +971,7 @@ a.highlight-circle-blush:hover {
 }
 
 .dark-feature-links a:hover {
-  color: #f3c8cb;
+  color: #f7e49e;
 }
 
 /* ==========================================================================
@@ -1082,7 +1083,7 @@ a.highlight-circle-blush:hover {
 }
 
 .work-visual-blush {
-  background: linear-gradient(155deg, #ead4d5 0%, #c9a1a0 100%);
+  background: linear-gradient(155deg, #fcf1c4 0%, #b7d5f0 100%);
   color: var(--ink);
 }
 
