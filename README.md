@@ -1,11 +1,11 @@
 # Marketing Lab — Market Research & Campaign Ideas
 
-A lightweight, static site built with plain HTML, CSS and minimal vanilla JavaScript across four sectors: **Food, Fashion, Finance and Sports**. No frameworks and no build step — deploys directly to Vercel from GitHub.
+A lightweight, static site built with plain HTML, CSS and minimal vanilla JavaScript across four sectors: **Food, Fashion, Lifestyle and Sports**. No frameworks and no build step — deploys directly to Vercel from GitHub.
 
 ## Pages
 
 - `index.html` — Overview hero, four sector cards (linking to filtered lists), Market Research & How I'd Market It paths, What I Create, Highlights, and Sector Roadmap.
-- `case-studies.html` — **Market Research** filterable index (All, Food, Fashion, Finance, Sports).
+- `case-studies.html` — **Market Research** filterable index (All, Food, Fashion, Lifestyle, Sports).
 - `crumbl.html` — Draft Crumbl Cookies market research teardown (Food).
 - `research-template.html` — Reusable 10-section market research template.
 - `my-campaigns.html` — **How I'd Market It** filterable index of speculative, independent campaign proposals.
