@@ -5,15 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Marketing Lab | Market Research &amp; Campaign Ideas</title>
   <meta name="description" content="Independent market research and speculative marketing campaign ideas across food, fashion, finance and sports.">
+  <meta name="theme-color" content="#3A2218">
   <meta property="og:title" content="Marketing Lab | Market Research &amp; Campaign Ideas">
   <meta property="og:description" content="Market research and campaign ideas across food, fashion, finance and sports.">
   <meta property="og:type" content="website">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=4">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Fraunces:opsz,SOFT,WONK,wght@9..144,100,1,900&family=Montserrat:wght@300;500;600;700&display=swap">
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@800;900&family=Mrs+Saint+Delafield&family=Outfit:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,600;1,700&display=swap">
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="script.js?v=4" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -21,7 +22,7 @@
   <header class="site-header">
     <div class="container nav-bar">
       <a class="brand" href="index.html">
-        <span class="brand-mark" aria-hidden="true">ML</span>
+        <span class="brand-dot" aria-hidden="true"></span>
         <span>Marketing Lab</span>
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
@@ -38,63 +39,69 @@
     </div>
   </header>
 
-  <main id="main-content" class="container">
-    <div class="poster-board">
-      <!-- ROW 1: Oxblood Hero Poster -->
-      <section class="poster-slide poster-slide-oxblood hero-poster" aria-labelledby="hero-heading">
-        <p class="hero-giant-title" aria-hidden="true">Marketing</p>
-
-        <div class="hero-sticker-row" aria-hidden="true">
-          <img class="sticker" src="stickers/food.svg" alt="" width="50" height="50">
-          <img class="sticker" src="stickers/fashion.svg" alt="" width="50" height="50">
-          <img class="sticker" src="stickers/finance.svg" alt="" width="50" height="50">
-          <img class="sticker" src="stickers/sports.svg" alt="" width="50" height="50">
+  <main id="main-content">
+    <!-- 1. Hero — Espresso Brown + Butter Kicker + Giant Persimmon Orange Type -->
+    <section class="hero-band" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-type-lockup" aria-hidden="true">
+          <span class="hero-kicker-butter">market research &amp;</span>
+          <span class="hero-giant-orange">campaigns</span>
+          <div class="hero-script-butter">marketing lab</div>
         </div>
 
-        <div class="hero-center-medallion" style="max-width:760px;margin:0 auto 1.4rem;">
-          <strong>Food &middot; Fashion &middot; Finance &middot; Sports</strong>
-          <h1 id="hero-heading" style="color:#ffffff;font-size:clamp(1.65rem,3.6vw,2.45rem);line-height:1.12;margin:0 0 0.85rem;text-transform:none;">
-            Market research and campaign ideas across food, fashion, finance and sports.
-          </h1>
-          <p style="max-width:60ch;">
-            Two things live here: structured market research analysing how real companies market themselves, and speculative campaign plans showing how I would market a chosen brand across email, social, paid, content, partnerships and events.
-          </p>
-          <div class="slide-actions">
-            <a class="btn btn-light" href="case-studies.html">Market Research</a>
-            <a class="btn" style="border-color:rgba(255,255,255,0.65);" href="my-campaigns.html">How I'd Market It</a>
+        <div class="hero-bottom-row">
+          <div class="hero-tagline-col">
+            <h1 id="hero-heading" class="hero-tagline">
+              Market research and campaign ideas across
+              <span class="tagline-highlight">food, fashion, finance &amp; sports.</span>
+            </h1>
+            <p class="hero-subtitle">
+              Two things live here: structured market research analysing how real companies market themselves, and speculative campaign plans showing how I would market a chosen brand across email, social, paid, content, partnerships and events.
+            </p>
+            <div class="hero-cta-row">
+              <a class="btn-orange" href="case-studies.html">Market Research &rarr;</a>
+              <a class="btn-butter" href="my-campaigns.html">How I'd Market It &rarr;</a>
+            </div>
+          </div>
+
+          <div class="hero-stickers" aria-hidden="true">
+            <img class="sticker" src="stickers/food.svg?v=4" alt="" width="58" height="58">
+            <img class="sticker" src="stickers/fashion.svg?v=4" alt="" width="58" height="58">
+            <img class="sticker" src="stickers/finance.svg?v=4" alt="" width="58" height="58">
+            <img class="sticker" src="stickers/sports.svg?v=4" alt="" width="58" height="58">
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="hero-poster-foot">
-          <span class="hero-sector-note">Independent Research &amp; Speculative Campaigns</span>
-          <span class="hero-sector-note">Sourced Figures Only &middot; No Brand Affiliation</span>
+    <!-- 2. Full-Bleed Butter Yellow Band — Four Sectors -->
+    <section class="butter-band" aria-labelledby="sectors-heading">
+      <div class="container">
+        <div class="band-header-split">
+          <div>
+            <div class="espresso-dots-pill" aria-hidden="true"><i></i><i></i><i></i></div>
+            <h2 id="sectors-heading" class="butter-big-heading">four sectors</h2>
+          </div>
+          <p class="butter-band-lead">
+            Explore filtered market research teardowns and speculative campaign ideas by sector.
+          </p>
         </div>
-      </section>
-
-      <!-- ROW 2: Four Sector Cards (Food, Fashion, Finance, Sports) -->
-      <section class="poster-slide" aria-labelledby="sectors-heading">
-        <div class="lined-title" style="color:var(--oxblood);margin-bottom:0.45rem;">
-          <h2 id="sectors-heading">Four Sectors</h2>
-        </div>
-        <p class="muted" style="text-align:center;margin:0 auto 0.6rem;font-size:0.9rem;">
-          Explore filtered market research and speculative campaign ideas by sector.
-        </p>
 
         <div class="sector-grid">
           <article class="sector-card">
             <div>
               <div class="sector-card-head">
                 <div>
-                  <span class="sector-card-kicker">Sector 01</span>
+                  <span class="sector-kicker">Sector 01</span>
                   <h3>Food</h3>
                 </div>
-                <img class="sticker" src="stickers/food.svg" alt="" width="58" height="58" aria-hidden="true">
+                <img class="sticker" src="stickers/food.svg?v=4" alt="" width="58" height="58" aria-hidden="true">
               </div>
               <p>Rotating menus, retail footfall, social hooks, creator reviews and repeat-visit loops.</p>
             </div>
-            <div class="sector-card-links">
-              <a href="case-studies.html?sector=food">Research &rarr;</a>
-              <a href="my-campaigns.html?sector=food">Campaigns &rarr;</a>
+            <div class="sector-links">
+              <a class="sector-pill-link" href="case-studies.html?sector=food">Research &rarr;</a>
+              <a class="sector-pill-link sector-pill-link-alt" href="my-campaigns.html?sector=food">Campaigns &rarr;</a>
             </div>
           </article>
 
@@ -102,16 +109,16 @@
             <div>
               <div class="sector-card-head">
                 <div>
-                  <span class="sector-card-kicker">Sector 02</span>
+                  <span class="sector-kicker">Sector 02</span>
                   <h3>Fashion</h3>
                 </div>
-                <img class="sticker" src="stickers/fashion.svg" alt="" width="58" height="58" aria-hidden="true">
+                <img class="sticker" src="stickers/fashion.svg?v=4" alt="" width="58" height="58" aria-hidden="true">
               </div>
               <p>Brand positioning, seasonal drops, visual storytelling, creator seeding and community loyalty.</p>
             </div>
-            <div class="sector-card-links">
-              <a href="case-studies.html?sector=fashion">Research &rarr;</a>
-              <a href="my-campaigns.html?sector=fashion">Campaigns &rarr;</a>
+            <div class="sector-links">
+              <a class="sector-pill-link" href="case-studies.html?sector=fashion">Research &rarr;</a>
+              <a class="sector-pill-link sector-pill-link-alt" href="my-campaigns.html?sector=fashion">Campaigns &rarr;</a>
             </div>
           </article>
 
@@ -119,16 +126,16 @@
             <div>
               <div class="sector-card-head">
                 <div>
-                  <span class="sector-card-kicker">Sector 03</span>
+                  <span class="sector-kicker">Sector 03</span>
                   <h3>Finance</h3>
                 </div>
-                <img class="sticker" src="stickers/finance.svg" alt="" width="58" height="58" aria-hidden="true">
+                <img class="sticker" src="stickers/finance.svg?v=4" alt="" width="58" height="58" aria-hidden="true">
               </div>
               <p>Trust-led positioning, clear product communications, onboarding flows and retention habits.</p>
             </div>
-            <div class="sector-card-links">
-              <a href="case-studies.html?sector=finance">Research &rarr;</a>
-              <a href="my-campaigns.html?sector=finance">Campaigns &rarr;</a>
+            <div class="sector-links">
+              <a class="sector-pill-link" href="case-studies.html?sector=finance">Research &rarr;</a>
+              <a class="sector-pill-link sector-pill-link-alt" href="my-campaigns.html?sector=finance">Campaigns &rarr;</a>
             </div>
           </article>
 
@@ -136,236 +143,239 @@
             <div>
               <div class="sector-card-head">
                 <div>
-                  <span class="sector-card-kicker">Sector 04</span>
+                  <span class="sector-kicker">Sector 04</span>
                   <h3>Sports</h3>
                 </div>
-                <img class="sticker" src="stickers/sports.svg" alt="" width="58" height="58" aria-hidden="true">
+                <img class="sticker" src="stickers/sports.svg?v=4" alt="" width="58" height="58" aria-hidden="true">
               </div>
               <p>Fan engagement, event and matchday campaigns, brand partnerships and membership retention.</p>
             </div>
-            <div class="sector-card-links">
-              <a href="case-studies.html?sector=sports">Research &rarr;</a>
-              <a href="my-campaigns.html?sector=sports">Campaigns &rarr;</a>
+            <div class="sector-links">
+              <a class="sector-pill-link" href="case-studies.html?sector=sports">Research &rarr;</a>
+              <a class="sector-pill-link sector-pill-link-alt" href="my-campaigns.html?sector=sports">Campaigns &rarr;</a>
             </div>
           </article>
         </div>
-      </section>
-
-      <!-- ROW 3: Two Clear Paths — Market Research | How I'd Market It -->
-      <div class="poster-row">
-        <!-- Path A: Market Research -->
-        <section class="poster-slide" aria-labelledby="research-path-heading">
-          <div class="case-slide-head">
-            <h2 id="research-path-heading">Market Research</h2>
-            <span class="case-slide-sub">Featured: Crumbl Cookies (Food &middot; Draft)</span>
-          </div>
-
-          <div class="mosaic-pair">
-            <div class="mosaic-board">
-              <span class="mosaic-board-label">01 &middot; Strategy &amp; Execution</span>
-              <div class="mosaic-cells">
-                <div class="mosaic-cell mosaic-cell-dark"><strong>Rotating Menu</strong>Scheduled weekly scarcity</div>
-                <div class="mosaic-cell"><strong>Sunday Reveal</strong>Predictable social drop</div>
-                <div class="mosaic-cell"><strong>Visual Box</strong>Built for filming &amp; reviews</div>
-                <div class="mosaic-cell mosaic-cell-dark"><strong>Owned App</strong>Rewards &amp; push reminders</div>
-              </div>
-            </div>
-
-            <div class="mosaic-board">
-              <span class="mosaic-board-label">02 &middot; Weekly Loop &amp; Take</span>
-              <div class="mosaic-cells">
-                <div class="mosaic-cell"><strong>Sun &rarr; Mon</strong>Reveal sparks creator tests</div>
-                <div class="mosaic-cell mosaic-cell-dark"><strong>Mid &rarr; End</strong>Footfall &amp; last-chance urgency</div>
-                <div class="mosaic-cell mosaic-cell-dark"><strong>Key Risks</strong>Platform reliance &amp; fatigue</div>
-                <div class="mosaic-cell"><strong>Takeaways</strong>Cadence &amp; owned channels</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="slide-actions">
-            <a class="btn" href="crumbl.html">Read Crumbl Study</a>
-            <a class="btn btn-secondary" href="case-studies.html">All Market Research</a>
-            <a class="btn btn-secondary" href="research-template.html">Research Template</a>
-          </div>
-        </section>
-
-        <!-- Path B: How I'd Market It -->
-        <section class="poster-slide poster-slide-oxblood" aria-labelledby="campaigns-path-heading">
-          <div class="lined-title">
-            <h2 id="campaigns-path-heading">How I'd Market It</h2>
-          </div>
-          <p style="text-align:center;font-size:0.88rem;margin:0 auto 1rem;max-width:52ch;color:rgba(255,255,255,0.9);">
-            Speculative, independent campaign blueprints combining email, social, paid, content, partnerships and events.
-          </p>
-
-          <div class="stories-trio">
-            <article class="story-frame">
-              <div>
-                <span class="story-step">Part 01 &middot; Strategy</span>
-                <h3>Core Idea &amp; Channels</h3>
-              </div>
-              <p>Starts from an audience insight, then assigns clear roles across email, social, paid, content, partnerships and events.</p>
-              <span class="story-cta-tag">6 Channels</span>
-            </article>
-
-            <article class="story-frame story-frame-mid">
-              <div>
-                <span class="story-step">Part 02 &middot; Creative</span>
-                <h3>Emails &amp; Social Posts</h3>
-              </div>
-              <p>Includes full sample email copy (subject, preview, body, CTA) plus ready-to-adapt social post concepts.</p>
-              <span class="story-cta-tag">Sample Copy</span>
-            </article>
-
-            <article class="story-frame">
-              <div>
-                <span class="story-step">Part 03 &middot; Proof</span>
-                <h3>Tests &amp; Risks</h3>
-              </div>
-              <p>Maps a 4-week rollout, A/B test hypotheses, proposed success metrics and realistic execution risks.</p>
-              <span class="story-cta-tag">4-Week Plan</span>
-            </article>
-          </div>
-
-          <div class="slide-actions">
-            <a class="btn btn-light" href="my-campaigns.html">Explore Campaigns</a>
-            <a class="btn" style="border-color:rgba(255,255,255,0.65);" href="campaign-template.html">Campaign Template</a>
-          </div>
-        </section>
       </div>
+    </section>
 
-      <!-- ROW 4: What I Create (Grouped under Research & Campaigns) -->
-      <section class="poster-slide poster-slide-blush" aria-labelledby="create-heading">
-        <h2 id="create-heading" class="icreate-title">What I Create</h2>
-
-        <div class="branch-grid">
-          <div class="branch-col">
-            <span class="branch-head">Research</span>
-            <ul class="branch-list">
-              <li>
-                <a class="branch-pill" href="research-template.html#section-snapshot">Company Snapshots</a>
-                <span class="branch-outcome">Clarifies the product, business model and current footprint before digging deeper.</span>
-              </li>
-              <li>
-                <a class="branch-pill" href="research-template.html#section-audience">Audience &amp; Positioning Audits</a>
-                <span class="branch-outcome">Shows who buys, what triggers action and how a brand stands apart from rivals.</span>
-              </li>
-              <li>
-                <a class="branch-pill" href="research-template.html#section-channels">Channel Mix Teardowns</a>
-                <span class="branch-outcome">Maps how email, social, paid, content, partnerships and events work together.</span>
-              </li>
-              <li>
-                <a class="branch-pill" href="crumbl.html#section-loop">Weekly &amp; Campaign Loops</a>
-                <span class="branch-outcome">Reveals how predictable cadence turns one-off launches into repeat visits.</span>
-              </li>
-              <li>
-                <a class="branch-pill" href="research-template.html#section-competitors">Competitor Comparisons</a>
-                <span class="branch-outcome">Spots category whitespace and overused messaging before picking an angle.</span>
-              </li>
-              <li>
-                <a class="branch-pill" href="crumbl.html#section-take">What Works, Risks &amp; Takeaways</a>
-                <span class="branch-outcome">Separates durable marketing mechanics from fragile trends and platform risks.</span>
-              </li>
-            </ul>
-          </div>
-
-          <div class="branch-col">
-            <span class="branch-head">Campaigns</span>
-            <ul class="branch-list">
-              <li>
-                <a class="branch-pill" href="campaign-template.html#section-idea">Core Campaign Ideas</a>
-                <span class="branch-outcome">Turns a researched audience insight into one focused, memorable campaign hook.</span>
-              </li>
-              <li>
-                <a class="branch-pill" href="campaign-template.html#section-channels">Multi-Channel Plans</a>
-                <span class="branch-outcome">Defines practical roles for email, social, paid, content, partnerships and events.</span>
-              </li>
-              <li>
-                <a class="branch-pill" href="campaign-template.html#section-rollout">4-Week Rollouts</a>
-                <span class="branch-outcome">Sequences setup, launch, amplification and post-campaign review step by step.</span>
-              </li>
-              <li>
-                <a class="branch-pill" href="campaign-template.html#section-emails">Sample Email Sequences</a>
-                <span class="branch-outcome">Provides ready-to-read subject lines, preview text, plain-English body copy and CTAs.</span>
-              </li>
-              <li>
-                <a class="branch-pill" href="campaign-template.html#section-social">Sample Social Posts</a>
-                <span class="branch-outcome">Shows concrete feed concepts, hooks and calls to action across formats.</span>
-              </li>
-              <li>
-                <a class="branch-pill" href="campaign-template.html#section-tests">Tests, Metrics &amp; Risk Checks</a>
-                <span class="branch-outcome">Sets A/B test hypotheses, proposed metrics and clear guardrails before spending.</span>
-              </li>
-            </ul>
-          </div>
+    <!-- 3. Espresso Bento Showcase — Two Clear Paths -->
+    <section class="work-band" aria-labelledby="paths-heading">
+      <div class="container">
+        <div class="band-header-split">
+          <h2 id="paths-heading" class="work-heading">two parts</h2>
+          <p class="work-intro">
+            Start with real-world brand breakdowns or dive straight into speculative campaign blueprints.
+          </p>
         </div>
-      </section>
 
-      <!-- ROW 5: Highlights (4 Readable Circles) | Sector Roadmap -->
-      <div class="poster-row">
-        <!-- Left Slide: HIGHLIGHTS -->
-        <section class="poster-slide" aria-labelledby="highlights-heading">
-          <div class="lined-title" style="color:var(--oxblood);">
-            <h2 id="highlights-heading">Highlights</h2>
-          </div>
+        <div class="bento-two-grid">
+          <!-- Path A: Market Research -->
+          <article class="bento-card">
+            <div>
+              <div class="bento-tags">
+                <span class="bento-tag">Part A</span>
+                <span class="bento-tag bento-tag-orange">Featured: Crumbl (Draft)</span>
+              </div>
+              <h3 class="bento-title">Market Research</h3>
+              <p class="bento-desc">
+                How companies market themselves and what actually works &mdash; positioning, audience, channels, content, email, social and campaigns.
+              </p>
+              <div class="mini-highlight-grid">
+                <div class="mini-tile"><strong>Rotating Menu</strong>Scheduled weekly scarcity</div>
+                <div class="mini-tile"><strong>Sunday Reveal</strong>Predictable social drop</div>
+                <div class="mini-tile"><strong>Creator Loop</strong>Monday taste-test reviews</div>
+                <div class="mini-tile"><strong>Owned Channels</strong>App alerts &amp; rewards</div>
+              </div>
+            </div>
+            <div class="bento-actions">
+              <a class="btn-butter" href="crumbl.html">Read Crumbl Study &rarr;</a>
+              <a class="btn-outline-butter" href="case-studies.html">All Research</a>
+              <a class="btn-outline-butter" href="research-template.html">Template</a>
+            </div>
+          </article>
 
-          <div class="highlights-circles-4" aria-label="Site highlights">
-            <div class="highlight-circle highlight-circle-solid">4 sectors</div>
-            <div class="highlight-circle highlight-circle-blush">Research + campaign ideas</div>
-            <div class="highlight-circle">Plain-English writing</div>
-            <div class="highlight-circle highlight-circle-solid">Sourced figures only</div>
-          </div>
-        </section>
-
-        <!-- Right Slide: Roadmap (1 Planned Research + 1 Planned Campaign per Sector) -->
-        <section class="poster-slide" aria-labelledby="roadmap-heading">
-          <h2 id="roadmap-heading" style="margin:0 0 0.3rem;">Roadmap</h2>
-          <p class="muted" style="font-size:0.86rem;margin-bottom:0.9rem;">
-            One market research teardown and one speculative campaign planned for each of the four sectors.
-          </p>
-
-          <div class="table-wrap" style="margin:0;">
-            <table class="roadmap-table">
-              <thead>
-                <tr>
-                  <th scope="col">Sector</th>
-                  <th scope="col">Market Research</th>
-                  <th scope="col">How I'd Market It</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <th scope="row">Food</th>
-                  <td><a href="crumbl.html">Crumbl Cookies</a> (Draft)</td>
-                  <td><a href="my-campaigns.html?sector=food">[Food brand] campaign</a> (Planned)</td>
-                </tr>
-                <tr>
-                  <th scope="row">Fashion</th>
-                  <td><a href="case-studies.html?sector=fashion">[Fashion brand] study</a> (Planned)</td>
-                  <td><a href="my-campaigns.html?sector=fashion">[Fashion brand] campaign</a> (Planned)</td>
-                </tr>
-                <tr>
-                  <th scope="row">Finance</th>
-                  <td><a href="case-studies.html?sector=finance">[Finance brand] study</a> (Planned)</td>
-                  <td><a href="my-campaigns.html?sector=finance">[Finance brand] campaign</a> (Planned)</td>
-                </tr>
-                <tr>
-                  <th scope="row">Sports</th>
-                  <td><a href="case-studies.html?sector=sports">[Sports brand] study</a> (Planned)</td>
-                  <td><a href="my-campaigns.html?sector=sports">[Sports brand] campaign</a> (Planned)</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </section>
+          <!-- Path B: How I'd Market It -->
+          <article class="bento-card">
+            <div>
+              <div class="bento-tags">
+                <span class="bento-tag">Part B</span>
+                <span class="bento-tag bento-tag-orange">Speculative &amp; Independent</span>
+              </div>
+              <h3 class="bento-title">How I'd Market It</h3>
+              <p class="bento-desc">
+                Independent campaign plans showing how I would market a chosen company across email, social, paid, content, partnerships and events.
+              </p>
+              <div class="mini-highlight-grid">
+                <div class="mini-tile"><strong>6-Channel Plan</strong>Email, social, paid, content, partners, events</div>
+                <div class="mini-tile"><strong>4-Week Rollout</strong>Setup, tease, launch &amp; review</div>
+                <div class="mini-tile"><strong>Sample Copy</strong>Emails + social post mockups</div>
+                <div class="mini-tile"><strong>Tests &amp; Risks</strong>A/B hypotheses &amp; guardrails</div>
+              </div>
+            </div>
+            <div class="bento-actions">
+              <a class="btn-orange" href="my-campaigns.html">Explore Campaigns &rarr;</a>
+              <a class="btn-outline-butter" href="campaign-template.html">Campaign Template</a>
+            </div>
+          </article>
+        </div>
       </div>
-    </div>
+    </section>
+
+    <!-- 4. Signature Full-Width Butter-Yellow Highlights Capsule Bar -->
+    <section class="pill-strip-section" aria-label="Site highlights">
+      <div class="container">
+        <div class="butter-capsule-bar">
+          <span class="capsule-item"><span class="capsule-dot" aria-hidden="true"></span>4 sectors</span>
+          <span class="capsule-item"><span class="capsule-dot" aria-hidden="true"></span>Research + campaign ideas</span>
+          <span class="capsule-item"><span class="capsule-dot" aria-hidden="true"></span>Plain-English writing</span>
+          <span class="capsule-item"><span class="capsule-dot" aria-hidden="true"></span>Sourced figures only</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Espresso Details Split: What I Create (Left) + Speech-Bubble Roadmap (Right) -->
+    <section class="details-band" aria-labelledby="create-heading">
+      <div class="container">
+        <div class="details-split">
+          <!-- Left: What I Create (Research & Campaigns) -->
+          <div>
+            <h2 id="create-heading" class="work-heading" style="margin-bottom:24px;">what i create</h2>
+
+            <span class="create-group-label">Research</span>
+            <div class="details-2x2">
+              <div class="detail-block">
+                <h3 class="detail-heading"><a href="research-template.html#section-snapshot">Company Snapshots</a></h3>
+                <div class="detail-meta">Research &middot; Template</div>
+                <p class="detail-copy">Clarifies the product, business model and current footprint before digging deeper.</p>
+              </div>
+              <div class="detail-block">
+                <h3 class="detail-heading"><a href="research-template.html#section-audience">Audience &amp; Positioning</a></h3>
+                <div class="detail-meta">Research &middot; Template</div>
+                <p class="detail-copy">Shows who buys, what triggers action and how a brand stands apart from rivals.</p>
+              </div>
+              <div class="detail-block">
+                <h3 class="detail-heading"><a href="research-template.html#section-channels">Channel Mix Teardowns</a></h3>
+                <div class="detail-meta">Research &middot; 6 Channels</div>
+                <p class="detail-copy">Maps how email, social, paid, content, partnerships and events work together.</p>
+              </div>
+              <div class="detail-block">
+                <h3 class="detail-heading"><a href="crumbl.html#section-loop">Weekly &amp; Campaign Loops</a></h3>
+                <div class="detail-meta">Research &middot; Crumbl</div>
+                <p class="detail-copy">Reveals how predictable cadence turns one-off launches into repeat visits.</p>
+              </div>
+              <div class="detail-block">
+                <h3 class="detail-heading"><a href="research-template.html#section-competitors">Competitor Comparisons</a></h3>
+                <div class="detail-meta">Research &middot; Whitespace</div>
+                <p class="detail-copy">Spots category whitespace and overused messaging before choosing an angle.</p>
+              </div>
+              <div class="detail-block">
+                <h3 class="detail-heading"><a href="crumbl.html#section-take">What Works &amp; Risks</a></h3>
+                <div class="detail-meta">Research &middot; Evaluation</div>
+                <p class="detail-copy">Separates durable marketing mechanics from fragile trends and platform risks.</p>
+              </div>
+            </div>
+
+            <span class="create-group-label">Campaigns</span>
+            <div class="details-2x2">
+              <div class="detail-block">
+                <h3 class="detail-heading"><a href="campaign-template.html#section-idea">Core Campaign Ideas</a></h3>
+                <div class="detail-meta">Campaigns &middot; Hook</div>
+                <p class="detail-copy">Turns a researched audience insight into one focused, memorable campaign hook.</p>
+              </div>
+              <div class="detail-block">
+                <h3 class="detail-heading"><a href="campaign-template.html#section-channels">Multi-Channel Plans</a></h3>
+                <div class="detail-meta">Campaigns &middot; Mix</div>
+                <p class="detail-copy">Defines practical roles for email, social, paid, content, partnerships and events.</p>
+              </div>
+              <div class="detail-block">
+                <h3 class="detail-heading"><a href="campaign-template.html#section-rollout">4-Week Rollouts</a></h3>
+                <div class="detail-meta">Campaigns &middot; Timeline</div>
+                <p class="detail-copy">Sequences setup, launch, amplification and post-campaign review step by step.</p>
+              </div>
+              <div class="detail-block">
+                <h3 class="detail-heading"><a href="campaign-template.html#section-emails">Sample Email Sequences</a></h3>
+                <div class="detail-meta">Campaigns &middot; Copy</div>
+                <p class="detail-copy">Provides subject lines, preview text, plain-English body copy and clear CTAs.</p>
+              </div>
+              <div class="detail-block">
+                <h3 class="detail-heading"><a href="campaign-template.html#section-social">Sample Social Posts</a></h3>
+                <div class="detail-meta">Campaigns &middot; Social</div>
+                <p class="detail-copy">Shows concrete feed concepts, hooks and calls to action across formats.</p>
+              </div>
+              <div class="detail-block">
+                <h3 class="detail-heading"><a href="campaign-template.html#section-tests">Tests, Metrics &amp; Risks</a></h3>
+                <div class="detail-meta">Campaigns &middot; Guardrails</div>
+                <p class="detail-copy">Sets A/B test hypotheses, proposed metrics and clear guardrails before spending.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Butter-Yellow Speech-Bubble Roadmap (1 Research + 1 Campaign per Sector) -->
+          <aside aria-labelledby="roadmap-heading">
+            <h2 id="roadmap-heading" class="work-heading" style="margin-bottom:24px;">sector roadmap</h2>
+
+            <div class="speech-stack">
+              <div class="speech-bubble">
+                <div class="speech-kicker">Sector 01 &middot; Food</div>
+                <h3 class="speech-title">Food &amp; Retail</h3>
+                <ul class="speech-rows">
+                  <li><span>Research: <a href="crumbl.html">Crumbl Cookies</a></span><span class="status-chip status-chip-draft">Draft</span></li>
+                  <li><span>Campaign: <a href="my-campaigns.html?sector=food">[Food brand]</a></span><span class="status-chip">Planned</span></li>
+                </ul>
+              </div>
+
+              <div class="speech-bubble">
+                <div class="speech-kicker">Sector 02 &middot; Fashion</div>
+                <h3 class="speech-title">Fashion</h3>
+                <ul class="speech-rows">
+                  <li><span>Research: <a href="case-studies.html?sector=fashion">[Fashion brand]</a></span><span class="status-chip">Planned</span></li>
+                  <li><span>Campaign: <a href="my-campaigns.html?sector=fashion">[Fashion brand]</a></span><span class="status-chip">Planned</span></li>
+                </ul>
+              </div>
+
+              <div class="speech-bubble">
+                <div class="speech-kicker">Sector 03 &middot; Finance</div>
+                <h3 class="speech-title">Finance</h3>
+                <ul class="speech-rows">
+                  <li><span>Research: <a href="case-studies.html?sector=finance">[Finance brand]</a></span><span class="status-chip">Planned</span></li>
+                  <li><span>Campaign: <a href="my-campaigns.html?sector=finance">[Finance brand]</a></span><span class="status-chip">Planned</span></li>
+                </ul>
+              </div>
+
+              <div class="speech-bubble">
+                <div class="speech-kicker">Sector 04 &middot; Sports</div>
+                <h3 class="speech-title">Sports</h3>
+                <ul class="speech-rows">
+                  <li><span>Research: <a href="case-studies.html?sector=sports">[Sports brand]</a></span><span class="status-chip">Planned</span></li>
+                  <li><span>Campaign: <a href="my-campaigns.html?sector=sports">[Sports brand]</a></span><span class="status-chip">Planned</span></li>
+                </ul>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>Marketing Lab &mdash; Market Research &amp; Campaign Ideas.</p>
-      <p>All campaign proposals are speculative and independent work, not affiliated with or endorsed by the brands shown.</p>
+  <footer class="closing-band">
+    <div class="container">
+      <div class="closing-top">
+        <p class="closing-display">explore the work<span>.</span></p>
+        <div class="closing-right">
+          <p class="closing-lead">
+            Browse real-world market research teardowns or inspect the reusable blueprints for speculative campaigns.
+          </p>
+          <div class="closing-actions">
+            <a class="btn-espresso" href="case-studies.html">Market Research &rarr;</a>
+            <a class="btn-orange" href="my-campaigns.html">How I'd Market It &rarr;</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Marketing Lab &mdash; Market Research &amp; Campaign Ideas.</p>
+        <p>All campaign proposals are speculative and independent work, not affiliated with or endorsed by the brands shown.</p>
+      </div>
     </div>
   </footer>
 </body>
