@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Cute cookie food sticker">
-  <circle cx="48" cy="50" r="37" fill="#FDF9EC" stroke="#FDF9EC" stroke-width="6"/>
-  <path d="M74 16l2.5 5.5 5.5 2.5-5.5 2.5-2.5 5.5-2.5-5.5-5.5-2.5 5.5-2.5z" fill="#FDF9EC" stroke="#FDF9EC" stroke-width="5" stroke-linejoin="round"/>
-  <circle cx="48" cy="50" r="32" fill="#D9A066" stroke="#3A2218" stroke-width="2.6"/>
-  <!-- Butter yellow scalloped frosting -->
-  <path d="M23 48c2-11 11-22 25-22 15 0 24 10 25 22-3 4-7 2-10 5-3 3-5 7-10 6-4-1-6-4-10-3-4 1-6 5-11 4-5-1-6-6-9-12z" fill="#F4ED9E" stroke="#3A2218" stroke-width="2.2" stroke-linejoin="round"/>
-  <circle cx="40" cy="43" r="2.6" fill="#3A2218"/>
-  <circle cx="56" cy="43" r="2.6" fill="#3A2218"/>
-  <circle cx="39.2" cy="42.1" r="0.9" fill="#FDF9EC"/>
-  <circle cx="55.2" cy="42.1" r="0.9" fill="#FDF9EC"/>
-  <ellipse cx="35.5" cy="46.5" rx="3.2" ry="1.8" fill="#FF4E08" opacity="0.45"/>
-  <ellipse cx="60.5" cy="46.5" rx="3.2" ry="1.8" fill="#FF4E08" opacity="0.45"/>
-  <path d="M44 46.5c1.6 2.6 6.4 2.6 8 0" fill="none" stroke="#3A2218" stroke-width="2.2" stroke-linecap="round"/>
-  <!-- Espresso & persimmon sprinkles -->
-  <rect x="33" y="33" width="6" height="2.6" rx="1.3" transform="rotate(-24 36 34)" fill="#3A2218"/>
-  <rect x="52" y="31" width="6" height="2.6" rx="1.3" transform="rotate(22 55 32)" fill="#FF4E08"/>
-  <rect x="44" y="32" width="5.5" height="2.5" rx="1.25" transform="rotate(-10 47 33)" fill="#FDF9EC"/>
-  <circle cx="34" cy="64" r="3.4" fill="#3A2218"/>
-  <circle cx="50" cy="68" r="3.8" fill="#3A2218"/>
-  <circle cx="64" cy="61" r="3.2" fill="#3A2218"/>
-  <path d="M74 16l2.5 5.5 5.5 2.5-5.5 2.5-2.5 5.5-2.5-5.5-5.5-2.5 5.5-2.5z" fill="#FF4E08" stroke="#3A2218" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="48" cy="50" r="37" fill="#F5F4EB" stroke="#F5F4EB" stroke-width="6"/>
+  <path d="M74 16l2.5 5.5 5.5 2.5-5.5 2.5-2.5 5.5-2.5-5.5-5.5-2.5 5.5-2.5z" fill="#F5F4EB" stroke="#F5F4EB" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="48" cy="50" r="32" fill="#D2A784" stroke="#4B222D" stroke-width="2.6"/>
+  <!-- Dusty rose scalloped frosting -->
+  <path d="M23 48c2-11 11-22 25-22 15 0 24 10 25 22-3 4-7 2-10 5-3 3-5 7-10 6-4-1-6-4-10-3-4 1-6 5-11 4-5-1-6-6-9-12z" fill="#F0CBD4" stroke="#4B222D" stroke-width="2.2" stroke-linejoin="round"/>
+  <circle cx="40" cy="43" r="2.6" fill="#4B222D"/>
+  <circle cx="56" cy="43" r="2.6" fill="#4B222D"/>
+  <circle cx="39.2" cy="42.1" r="0.9" fill="#F5F4EB"/>
+  <circle cx="55.2" cy="42.1" r="0.9" fill="#F5F4EB"/>
+  <ellipse cx="35.5" cy="46.5" rx="3.2" ry="1.8" fill="#9A3A55" opacity="0.45"/>
+  <ellipse cx="60.5" cy="46.5" rx="3.2" ry="1.8" fill="#9A3A55" opacity="0.45"/>
+  <path d="M44 46.5c1.6 2.6 6.4 2.6 8 0" fill="none" stroke="#4B222D" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Plum & sage sprinkles -->
+  <rect x="33" y="33" width="6" height="2.6" rx="1.3" transform="rotate(-24 36 34)" fill="#4B222D"/>
+  <rect x="52" y="31" width="6" height="2.6" rx="1.3" transform="rotate(22 55 32)" fill="#9A3A55"/>
+  <rect x="44" y="32" width="5.5" height="2.5" rx="1.25" transform="rotate(-10 47 33)" fill="#B5BC86"/>
+  <circle cx="34" cy="64" r="3.4" fill="#4B222D"/>
+  <circle cx="50" cy="68" r="3.8" fill="#4B222D"/>
+  <circle cx="64" cy="61" r="3.2" fill="#4B222D"/>
+  <path d="M74 16l2.5 5.5 5.5 2.5-5.5 2.5-2.5 5.5-2.5-5.5-5.5-2.5 5.5-2.5z" fill="#B5BC86" stroke="#4B222D" stroke-width="1.8" stroke-linejoin="round"/>
 </svg>

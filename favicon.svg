@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Marketing Lab favicon">
-  <rect width="32" height="32" rx="8" fill="#3A2218"/>
-  <text x="48%" y="56%" dominant-baseline="middle" text-anchor="middle" fill="#F4ED9E" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="900">ML</text>
-  <circle cx="25.5" cy="7" r="3" fill="#FF4E08"/>
+  <rect width="32" height="32" rx="8" fill="#4B222D"/>
+  <text x="48%" y="56%" dominant-baseline="middle" text-anchor="middle" fill="#B5BC86" font-family="Inter, -apple-system, sans-serif" font-size="12" font-weight="900">ML</text>
+  <circle cx="25.5" cy="7" r="3" fill="#F0CBD4"/>
 </svg>
